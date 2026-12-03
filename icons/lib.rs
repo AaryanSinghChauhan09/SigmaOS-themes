@@ -4,7 +4,7 @@
 //! Implements XDG Icon Theme specification lookup: directory hierarchies, size/scale matching,
 //! theme inheritance chains (fallback to hicolor/Adwaita), and symbolic SVG resolution.
 //!
-//! Inspired by Omarchy's crisp icon indexing, Hyprland's high-DPI scaling,
+//! SigmaOS-native component's crisp icon indexing, Hyprland's high-DPI scaling,
 //! and Catppuccin Mocha's glyph aesthetics.
 //!
 //! Principles: deterministic theme lookup fallback, pure `std`, zero `unsafe`.

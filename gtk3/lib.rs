@@ -4,7 +4,7 @@
 //! Generates and validates GTK3 CSS stylesheets mapping Catppuccin Mocha colors
 //! to standard GTK semantic color definitions (`@theme_bg_color`, `@theme_fg_color`, etc.).
 //!
-//! Inspired by Omarchy's seamless desktop theme integration, Hyprland's unified toolkit styling,
+//! SigmaOS-native component's seamless desktop theme integration, Hyprland's unified toolkit styling,
 //! and Catppuccin Mocha's warm aesthetic.
 //!
 //! Principles: semantic CSS token generation, pure `std`, zero `unsafe`.
