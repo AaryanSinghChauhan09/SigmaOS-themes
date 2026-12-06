@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT OR Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later OR Apache-2.0
 //! SigmaOS-theme-icon — Icon theme pack (mint-x/y/l).
 //!
 //! Implements XDG Icon Theme specification lookup: directory hierarchies, size/scale matching,
