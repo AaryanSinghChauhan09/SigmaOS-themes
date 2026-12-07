@@ -25,8 +25,12 @@ pub enum GtkThemeError {
 impl fmt::Display for GtkThemeError {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         match self {
-            Self::InvalidColorHex(h) => write!(f, "invalid hex color string: '{h}' (expected #rrggbb)"),
-            Self::InvalidBorderRadius(r) => write!(f, "border radius {r}px out of bounds (0..=32px)"),
+            Self::InvalidColorHex(h) => {
+                write!(f, "invalid hex color string: '{h}' (expected #rrggbb)")
+            }
+            Self::InvalidBorderRadius(r) => {
+                write!(f, "border radius {r}px out of bounds (0..=32px)")
+            }
             Self::UnknownWidgetClass(w) => write!(f, "unrecognized GTK widget selector: '{w}'"),
         }
     }
@@ -68,7 +72,7 @@ impl GtkPalette {
             text_color: "#4c4f69".into(),        // Text
             selected_bg_color: "#8839ef".into(), // Mauve
             selected_fg_color: "#ffffff".into(),
-            border_color: "#ccd0da".into(),      // Surface0
+            border_color: "#ccd0da".into(), // Surface0
         }
     }
 }
@@ -191,6 +195,9 @@ mod tests {
         // Arrange
         let err = GtkThemeError::InvalidColorHex("xyz".into());
         // Act & Assert
-        assert_eq!(format!("{err}"), "invalid hex color string: 'xyz' (expected #rrggbb)");
+        assert_eq!(
+            format!("{err}"),
+            "invalid hex color string: 'xyz' (expected #rrggbb)"
+        );
     }
 }
