@@ -104,7 +104,7 @@ mod tests {
 
     #[test]
     fn test_theme_variants() {
-        let variants = vec![ThemeVariant::Light, ThemeVariant::Dark, ThemeVariant::Auto];
+        let variants = [ThemeVariant::Light, ThemeVariant::Dark, ThemeVariant::Auto];
         assert_eq!(variants.len(), 3);
     }
 
