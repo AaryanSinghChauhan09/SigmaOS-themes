@@ -1,6 +1,6 @@
 ---
 name: sigmaos-themes-maintenance
-description: Maintain SigmaOS-themes (system): Unified theming system: icons, GTK3, desktop themes, and design tokens
+description: "Maintain SigmaOS-themes (system): Unified theming system: icons, GTK3, desktop themes, and design tokens"
 ---
 
 # SigmaOS-themes Maintenance & Parity Skill
