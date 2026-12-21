@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-themes
 - **Description:** Unified theming system: icons, GTK3, desktop themes, and design tokens
-- **Implementation:** No source files detected (meta/docs only)
+- **Implementation:** Rust — 27 source file(s), ~1830 LOC + 4 shell script(s), ~137 LOC
 - **Language:** rust · **Maturity:** stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs(readme): regenerate from component state + real CLI usage (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
