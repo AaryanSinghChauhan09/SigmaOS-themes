@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 27 source file(s), ~1830 LOC + 4 shell script(s), ~137 LOC
 - **Language:** rust · **Maturity:** stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs(readme): regenerate from component state + real CLI usage (2026-12-21)
+- **Last commit:** docs(status): add generated What's-next block (maturity + milestone) (2026-12-21)
 - **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
@@ -22,6 +22,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** icons, gtk3-themes, desktop-themes, design-tokens
 - **Depends on:** —
+
+## What's next
+
+- **Declared maturity:** `stable`
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
 
