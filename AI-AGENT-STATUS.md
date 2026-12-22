@@ -20,7 +20,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** icons, gtk3-themes, desktop-themes, design-tokens
+- **Provides:** `icons`, `gtk3-themes`, `desktop-themes`, `design-tokens`
 - **Depends on:** —
 
 ## What's next
