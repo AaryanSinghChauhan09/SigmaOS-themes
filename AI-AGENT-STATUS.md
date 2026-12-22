@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-themes
 - **Description:** Unified theming system: icons, GTK3, desktop themes, and design tokens
-- **Implementation:** Rust — 27 source file(s), ~1830 LOC + 4 shell script(s), ~137 LOC
+- **Implementation:** Rust — 27 source file(s), ~1830 LOC + 4 shell script(s), ~138 LOC
 - **Language:** rust · **Maturity:** stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: normalize provides formatting to generator convention (2026-12-22)
+- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
 - **Working tree:** clean
 
 ## Connection status
