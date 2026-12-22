@@ -18,7 +18,7 @@
 
 ## 2. Connection Status (SigmaOS Fleet Interconnectivity)
 
-- **Provides:** `icons`, `gtk3-themes`, `desktop-themes`, `design-tokens`
+- **Provides:** icons, gtk3-themes, desktop-themes, design-tokens
 - **Consolidation / Suite Status:** Standalone (not part of a consolidated suite in `CONSOLIDATION.toml`)
 - **Fleet Control Plane (`SigmaOS`):** `tools-sigmaos.sh` Present · `AGENTS.md` Present · `COMPONENTS.toml` Registered
 - **GitHub Wiki Staging (`wiki/`):** Present & Clean
