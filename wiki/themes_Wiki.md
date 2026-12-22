@@ -6,7 +6,7 @@ Unified theming system: icons, GTK3, desktop themes, and design tokens
 
 SigmaOS-themes is a SigmaOS component. **Language:** rust · **Category:** Core Infrastructure
 
-**Provides:** `icons` `gtk3-themes` `desktop-themes` `design-tokens`
+**Provides:** `icons`, `gtk3-themes`, `desktop-themes`, `design-tokens`
 
 **Depends on:** (none)
 
