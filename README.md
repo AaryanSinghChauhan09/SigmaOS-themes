@@ -1,7 +1,7 @@
 # SigmaOS-themes
 
 - **Description:** Unified theming system: icons, GTK3, desktop themes, and design tokens
-- **Language:** rust · **Maturity:** stable
+- **Language:** rust · **Maturity:** Stable
 - **Implementation:** No source files detected yet (meta/docs scaffold)
 - **Tests:** none detected
 - **Provides:** `icons`, `gtk3-themes`, `desktop-themes`, `design-tokens`
