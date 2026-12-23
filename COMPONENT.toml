@@ -1,6 +1,7 @@
 [component]
 name = "SigmaOS-themes"
 description = "Unified theming system: icons, GTK3, desktop themes, and design tokens"
+license = "GPL-3.0-or-later"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-themes"
 engine = "theming"
 category = "Core Infrastructure"
