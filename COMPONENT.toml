@@ -4,7 +4,7 @@ description = "Unified theming system: icons, GTK3, desktop themes, and design t
 license = "GPL-3.0-or-later"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-themes"
 engine = "theming"
-category = "Core Infrastructure"
+category = "Desktop/UI"
 language = "rust"
 visibility = "public"
 
